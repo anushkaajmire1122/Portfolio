@@ -1,0 +1,753 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    overscroll-behavior-x: none;
+}
+
+.nav {
+    grid-area: nav;
+    height: 3rem;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.navleft {
+    color: black;
+    padding: 10px;
+}
+
+.navright ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+}
+
+.navright li {
+    padding: 1rem;
+}
+
+.navright a {
+    text-decoration: none;
+    color: black;
+    text-shadow: 0px 0px 5px gray;
+}
+
+.home {
+    background-image: url("assets/anu.png");
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 15% 15% 1fr 15%;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-areas:
+        "nav nav nav nav"
+        ". . . ."
+        ". . info .";
+}
+
+.info {
+    grid-area: info;
+    display: flex;
+    color: white;
+    font-size: 40px;
+    justify-content: flex-end;
+}
+
+.hero {
+    height: 100vh;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 15% 1fr 1fr 1fr 15%;
+    grid-template-rows: 120px 1fr 1fr 100px;
+    grid-template-areas:
+        ". intro . description ."
+        ". about about img ."
+        ". img1 img1 img ."
+        ". . . . .";
+    gap: 10px;
+}
+
+.intro {
+    grid-area: intro;
+    display: flex;
+    align-items: flex-end;
+    font-size: 30px;
+}
+
+.description {
+    grid-area: description;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.about {
+    grid-area: about;
+    height: 100%;
+    overflow: auto;
+    padding: 1.5rem;
+    background-color: lightgrey;
+}
+
+.img {
+    grid-area: img;
+}
+
+.img img {
+    height: 100%;
+    width: 100%;
+}
+
+.img1 {
+    grid-area: img1;
+    overflow: hidden;
+}
+
+.img1 img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 15% 1fr 1fr 1fr 1fr 15%;
+    grid-template-rows: 15% 1fr 1fr 15%;
+    grid-template-areas:
+        ". heading . . . ."
+        ". pic1 pic2 pic3 pic4 ."
+        ". pic5 pic6 pic7 pic8 ."
+        ". . . . . .";
+    height: 100vh;
+    width: 100%;
+}
+
+.heading {
+    grid-area: heading;
+    font-size: 2rem;
+}
+
+.pic1  { grid-area: pic1; }
+.pic2  { grid-area: pic2; }
+.pic3  { grid-area: pic3; }
+.pic4  { grid-area: pic4; }
+.pic5  { grid-area: pic5; }
+.pic6  { grid-area: pic6; }
+.pic7  { grid-area: pic7; }
+.pic8  { grid-area: pic8; }
+
+.pic1, .pic2, .pic3, .pic4,
+.pic5, .pic6, .pic7, .pic8 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.pic1 img, .pic2 img, .pic3 img, .pic4 img,
+.pic5 img, .pic6 img, .pic7 img, .pic8 img {
+    height: 90%;
+    width: 100%;
+}
+
+.certext {
+    display: grid;
+    margin-top: 2rem;
+    grid-template-columns: 15% 1fr 1fr 1fr 15%;
+    grid-template-rows: 1fr 1fr 1fr 1fr 10%;
+    grid-template-areas:
+        ". certificate . . ."
+        ". sr1 cer1 cerdis1 ."
+        ". sr2 cer2 cerdis2 ."
+        ". sr3 cer3 cerdis3 ."
+        ". . . . .";
+    height: 100vh;
+}
+
+.certificate {
+    grid-area: certificate;
+    display: flex;
+    align-items: flex-end;
+    font-size: 2.5rem;
+}
+
+#sr1 {
+     grid-area: sr1;
+}
+#sr2{
+     grid-area: sr2; 
+}
+#sr3{
+     grid-area: sr3; 
+}
+#cer1{
+     grid-area: cer1; 
+ }
+#cer2{
+     grid-area: cer2; 
+}
+#cer3 {
+     grid-area: cer3; 
+ }
+#cerdis1 {
+     grid-area: cerdis1; 
+}
+#cerdis2 {
+     grid-area: cerdis2; 
+}
+#cerdis3 {
+     grid-area: cerdis3; 
+}
+
+#sr1, #sr2, #sr3,
+#cer1, #cer2, #cer3,
+#cerdis1, #cerdis2, #cerdis3 {
+    border-bottom: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.piclayout {
+    height: 70vh;
+    display: grid;
+    grid-template-columns: 20% 1fr 1fr 1fr 1fr 20%;
+    grid-template-rows: 20% 1fr 1fr;
+    grid-template-areas:
+        ". . . . . ."
+        ". photo1 photo2 photo3 photo4 ."
+        ". . . . . .";
+}
+
+.skillhead { grid-area: skillhead; }
+
+.photo1 {
+     grid-area: photo1; 
+}
+.photo2 { 
+    grid-area: photo2; 
+}
+.photo3 { 
+    grid-area: photo3; 
+}
+.photo4 { 
+    grid-area: photo4; 
+}
+
+.photo1, .photo2, .photo3, .photo4 {
+    justify-content: center;
+    text-align: center;
+}
+
+.photo1 img, 
+.photo2 img,
+.photo3 img, .photo4 img {
+    height: 100%;
+    width: 100%;
+}
+
+.singlepic img {
+    height: 50vh;
+    width: 100%;
+}
+
+.little {
+    display: grid;
+    grid-template-columns: 15% 1fr 1fr 15%;
+    grid-template-rows: 15% 1fr 1fr 5%;
+    grid-template-areas:
+        ". intro1 dis1 ."
+        ". para littlepic ."
+        ". para littlepic ."
+        ". . . .";
+    height: 100vh;
+}
+
+.intro1 {
+    grid-area: intro1;
+    display: flex;
+    align-items: flex-end;
+    font-size: 2rem;
+}
+
+.dis1 {
+    grid-area: dis1;
+    display: flex;
+    align-items: flex-end;
+}
+
+.para {
+    grid-area: para;
+    background-color: lightgrey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.para td {
+    height: 30%;
+    width: 100%;
+    justify-content: center;
+}
+
+.para tr {
+    height: 3vh;
+    width: 100%;
+}
+
+.para button {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    /* cursor: pointer; */
+}
+
+.littlepic { grid-area: littlepic; }
+
+.littlepic img {
+    height: 100%;
+    width: 100%;
+}
+
+.footer {
+    min-height: 50vh;
+    display: grid;
+    grid-template-columns: 15% 1fr 1fr 1fr 15%;
+    grid-template-rows: 15% 1fr 15%;
+    grid-template-areas:
+        ". . . . ."
+        ". intromy links socialinks ."
+        ". . . . .";
+    background-color: lightgray;
+}
+
+.intromy {
+    grid-area: intromy;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.links {
+    grid-area: links;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.socialinks {
+    grid-area: socialinks;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.links li,
+.socialinks li {
+    list-style: none;
+}
+
+form td {
+    padding: 1rem;
+    vertical-align: top;
+}
+
+@media (max-width: 900px) {
+    .nav {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 10px 15px;
+        gap: 8px;
+        
+    }
+
+    .navright ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 4px;
+        display: flex;
+        position: relative;
+        top:-80px ;
+    }
+
+    .navright li {
+        padding: 0.5rem;
+        margin-top: 1
+    }
+    .navleft {
+        display: flex;
+        position: relative;
+        top:-80px ;
+    }
+
+    .hero {
+        grid-template-columns: 15% 1fr 1fr 15%;
+        grid-template-rows: 90px 30px 1fr 1fr 20% 100px;
+        grid-template-areas:
+            ". intro intro ."
+            ". description description ."
+            ". about about ."
+            ". img1 img1 ."
+            ". img img ."
+            ". . . .";
+    }
+
+    .intro {
+        justify-content: space-evenly;
+    }
+
+    .layout {
+        grid-template-columns: 15% 1fr 1fr 15%;
+        grid-template-rows: 15% 1fr 1fr 1fr 1fr 3%;
+        grid-template-areas:
+            ". heading . ."
+            ". pic1 pic2 ."
+            ". pic3 pic4 ."
+            ". pic5 pic6 ."
+            ". pic7 pic8 ."
+            ". . . .";
+        height: 150vh;
+        gap: 15px;
+    }
+
+    .heading {
+        display: flex;
+        align-items: flex-end;
+    }
+
+    .certext {
+        grid-template-columns: 10% 60px 1fr 1fr 10%;
+        grid-template-rows: auto auto auto auto auto;
+        grid-template-areas:
+            ". certificate certificate certificate ."
+            ". sr1 cer1 cerdis1 ."
+            ". sr2 cer2 cerdis2 ."
+            ". sr3 cer3 cerdis3 ."
+            ". . . . .";
+        height: auto;
+        min-height: 50vh;
+        gap: 0;
+    }
+
+    .certificate {
+        padding: 1rem 0;
+    }
+
+    .piclayout {
+        height: auto;
+        grid-template-columns: 10% 1fr 1fr 20%;
+        grid-template-rows:auto auto auto;
+        grid-template-areas:
+            ". skillhead skillhead ."
+            ". photo1 photo2 ."
+            ". photo3 photo4 ."
+            ". . . .";
+         gap: 20px;
+    }
+    .photo1{
+        height: 90%;
+        display: flex;
+        justify-content: center;
+        flex-direction:column ;
+    }
+    .photo2{
+        height: 90%;
+        display: flex;
+        justify-content: center;
+        flex-direction:column;
+    }
+    .photo3{
+        height: 90%;
+    }
+    .photo4{
+        height: 90%;
+    }
+
+    .skillhead {
+        display: flex;
+        justify-content: center;
+    }
+
+    .little {
+        grid-template-rows: 10% 5% 1fr 80vh ;
+        grid-template-areas:
+            ". intro1 intro1 ."
+            ". dis1 dis1 ."
+            ". para para ."
+            ". littlepic littlepic .";
+        margin: 60px;
+        overflow: hidden;
+    }
+    .littlepic img{
+        height:auto;
+        width: 100%;
+        object-fit: contain; 
+     }
+    .footer {
+        height: 100%;
+        grid-template-columns: 15% 1fr 1fr 15%;
+        grid-template-rows: 15% 1fr 1fr 1fr 15%;
+        grid-template-areas:
+            ". . . ."
+            ". intromy intromy ."
+            ". links links ."
+            ". socialinks socialinks ."
+            ". . . .";
+        gap: 30px;
+    }
+}
+
+@media (max-width: 557px) {
+    .parent {
+        width: 100vw;
+        overflow-x: hidden;
+    }
+
+    .nav {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: auto;
+        padding: 15px 0;
+    }
+
+    .navleft {
+        margin-bottom: 10px;
+    }
+
+    .navright ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .navright li {
+        padding: 0;
+    }
+
+    .info {
+        justify-content: center;
+        text-align: center;
+        font-size: 2rem;
+        padding: 20px;
+    }
+
+    .hero {
+        grid-template-columns: 5% 1fr 5%;
+        grid-template-rows: auto auto auto auto auto;
+        grid-template-areas:
+            ". intro ."
+            ". description ."
+            ". about ."
+            ". img1 ."
+            ". img .";
+        height: auto;
+        gap: 20px;
+        padding-bottom: 30px;
+    }
+
+    .intro,
+    .description {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .img img,
+    .img1 img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .layout {
+        grid-template-columns: 5% 1fr 5%;
+        grid-template-rows: auto auto auto auto auto auto auto auto;
+        grid-template-areas:
+            ". heading ."
+            ". pic1 ."
+            ". pic2 ."
+            ". pic3 ."
+            ". pic4 ."
+            ". pic5 ."
+            ". pic6 ."
+            ". pic7 ."
+            ". pic8 .";
+        height: 350vh;
+        gap: 20px;
+    }
+
+    .heading {
+        text-align: center;
+        justify-content: center;
+    }
+
+    .heading h1 {
+        font-size: 3rem;
+    }
+
+    .pic1, .pic2, .pic3, .pic4,
+    .pic5, .pic6, .pic7, .pic8 {
+        border: 1px solid black;
+        padding: 10px;
+        height: auto;
+    }
+
+    .pic1 img, .pic2 img, .pic3 img, .pic4 img,
+    .pic5 img, .pic6 img, .pic7 img, .pic8 img {
+        width: auto;
+        height: 90%;
+       column-gap:  10px;
+       object-fit: scale-down;
+        margin:10px ;
+    }
+
+    .certext {
+        grid-template-columns: 5% 1fr 5%;
+        grid-template-rows: auto auto auto auto auto auto auto;
+        grid-template-areas:
+            ". certificate ."
+            ". cer1 ."
+            ". cerdis1 ."
+            ". cer2 ."
+            ". cerdis2 ."
+            ". cer3 ."
+            ". cerdis3 .";
+        height: auto;
+        gap: 10px;
+        margin-top: 40px;
+    }
+
+    .certificate {
+        justify-content: center;
+        font-size: 2rem;
+    }
+
+    #sr1, #sr2, #sr3 {
+        display: none;
+    }
+
+    #cer1, #cer2, #cer3,
+    #cerdis1, #cerdis2, #cerdis3 {
+        padding: 0.75rem 0;
+    }
+
+    .piclayout {
+        height: 90vh;
+        grid-template-columns: 10% 1fr 1fr 20%;
+        grid-template-rows: 10% 1fr 1fr 15%;
+        grid-template-areas:
+            ". skillhead skillhead ."
+            ". photo1 photo2 ."
+            ". photo3 photo4 ."
+            ". . . .";
+            gap:0% ;
+    }
+    .photo1{
+        height: 50%;
+        display: flex;
+        justify-content:center ;
+        flex-direction:column ;
+    }
+    .photo2{
+        height: 50%;
+         display: flex;
+        justify-content:center ;
+        flex-direction:column ;
+    }
+    
+    .photo3{
+        height: 50%;
+         display: flex;
+        justify-content:center ;
+        flex-direction:column ;
+    }
+    
+    .photo4{
+        height: 50%;
+         display: flex;
+        justify-content:center ;
+        flex-direction:column ;
+    }
+    
+
+    .skillhead {
+        text-align: center;
+    }
+
+    .photo1, .photo2,
+    .photo3, .photo4 {
+        text-align: center;
+        width: 200px;
+        margin: auto;
+    }
+
+    .photo1 img, .photo2 img,
+    .photo3 img, .photo4 img {
+        width: 150px;
+        height: 150px;
+        margin: auto;
+        object-fit: contain;
+    }
+
+    .singlepic img {
+        width: 100%;
+        height: auto;
+    }
+
+    .little {
+        grid-template-columns: 5% 1fr 5%;
+        grid-template-rows: auto auto auto auto;
+        grid-template-areas:
+            ". intro1 ."
+            ". dis1 ."
+            ". para ."
+            ". littlepic .";
+        height: auto;
+        margin-bottom: 2rem;
+    
+    }
+
+    .intro1,
+    .dis1 {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .para {
+        padding: 15px;
+    
+    }
+
+    .para table,
+    input[type="text"],
+    input[type="email"] {
+        width: 100%;
+    }
+    
+    
+    
+
+    .footer {
+        grid-template-columns: 5% 1fr 5%;
+        grid-template-rows: auto auto auto;
+        grid-template-areas:
+            ". intromy ."
+            ". links ."
+            ". socialinks .";
+        gap: 20px;
+        padding: 20px 0;
+    }
+
+    .links ul,
+    .socialinks ul {
+        text-align: center;
+    }
+}
